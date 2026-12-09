@@ -6,11 +6,14 @@
 
 [![Runs on Atlassian](https://img.shields.io/badge/Runs%20on%20Atlassian-100%25%20Zero%20Egress-0052CC?logo=atlassian)](https://go.atlassian.com/runs-on-atlassian)
 [![Jira Cloud](https://img.shields.io/badge/Jira%20Cloud-30--Day%20Free%20Trial-1F845A?logo=jira)](https://marketplace.atlassian.com/apps/562168567?tab=overview)
+[![User Guide](https://img.shields.io/badge/Docs-5--Min%20User%20%26%20Admin%20Guide-091E42)](./USER_GUIDE.md)
 [![Interactive Sandbox](https://img.shields.io/badge/Live%20Browser%20Sandbox-Try%20Without%20Login-0C66E4)](https://orphik.github.io/spec-bridge-community/)
 [![Watch Demo](https://img.shields.io/badge/90s%20Product%20Demo-Watch%20on%20YouTube-FF0000?logo=youtube)](https://youtu.be/oSoXlrKdjEU)
 [![MCP Ready](https://img.shields.io/badge/MCP-Cursor%20%7C%20Claude%20Code%20%7C%20Copilot%20%7C%20Rovo-6E5DC6)](#quick-start-connect-your-ide-coding-agent)
 
 **Spec Bridge** is the Spec-Driven Development (SDD) pre-flight gatekeeper for **Jira Cloud** and **Confluence**. It catches unstated edge cases, contradictions, permission holes, and scope creep *before* AI coding agents write a single line of code.
+
+> **Just installed Spec Bridge in Jira?** Start with the step-by-step [**User & Admin Guide (`USER_GUIDE.md`)**](./USER_GUIDE.md) — covers revealing the Jira Issue Panel in 60 seconds, configuring your Project Constitution, decomposing Confluence PRDs vs. standalone 2-sentence Stories, enabling Workflow Drift Validators, and zero-credit AI coding-agent exports.
 
 > **Official Repository Notice:** This public repository hosts the **open-source IDE Agent Starter Rules**, **Documentation**, and **Community Feature Roadmap** for Spec Bridge. Zero application source code is hosted here—Spec Bridge runs 100% natively inside Atlassian Forge Cloud with **zero external data egress**.
 
